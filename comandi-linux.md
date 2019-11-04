@@ -2,11 +2,11 @@
 lista file dentro alla directory scelta
 ### comando mkdir
 crea cartella
-### chmod
+### comando chmod
 cambia permessi file
 ### comando man
 manuale
-### cd
+### comando cd
 cambia directory
 ### comando clear
 cancella schermo
