@@ -30,5 +30,7 @@ source ciao.sh
 (risultato)
 
 Mario Verdi
+
 Gianni Rossi
+
 Mirco blu
