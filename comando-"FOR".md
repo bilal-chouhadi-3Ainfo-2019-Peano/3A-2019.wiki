@@ -10,3 +10,22 @@ il comando "for  si usa creando un file è modificarlo con nano con i comandi:
 una volta salvato basta fare il comando:
 ### source [nome del file]
 si ottiene le parole che avete scelto
+
+
+# ESEMPIO
+nano ciao.sh
+
+for nome in "Mario Verdi" "Gianni Rossi" "Mirco Blu"
+do 
+echo $nome
+done
+
+(salva)
+
+source ciao.sh 
+
+(risultato)
+
+Mario Verdi
+Gianni Rossi
+Mirco blu
