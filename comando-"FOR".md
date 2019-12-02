@@ -16,8 +16,11 @@ si ottiene le parole che avete scelto
 nano ciao.sh
 
 for nome in "Mario Verdi" "Gianni Rossi" "Mirco Blu"
+
 do 
+
 echo $nome
+
 done
 
 (salva)
