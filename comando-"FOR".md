@@ -1,5 +1,5 @@
 ## comando "FOR"
-il comando for si usa creando un file è modificarlo con nano con i comandi:
+il comando ## for##  si usa creando un file è modificarlo con nano con i comandi:
 ### for [nome da scegliere] in [parole a scelta]
 ### do
 ###  echo [nome specificato]
